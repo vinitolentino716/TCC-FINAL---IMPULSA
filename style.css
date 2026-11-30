@@ -412,6 +412,32 @@ transform: translateY(-15px);
     object-position: center;
     display: block;
 }
+.card-curso,
+.card-curse,
+.box-curso {
+    height: 340px;
+}
+.botao-saiba-mais {
+    display: block;
+    width: fit-content;
+    padding: 8px 20px;
+    margin: 15px auto 0;
+
+    background-color: #8B1538;
+    color: white;
+    border-radius: 25px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.botao-saiba-mais:hover {
+    background-color: #5A0C1F;
+}
 .informações-curse{
 padding: 20px;
 text-align: center;
@@ -886,8 +912,8 @@ transform: translateY(-5px);
     margin: 105px 0 0 !important;
     padding: 0;
      position: relative !important;
-    top: -320px !important;
-    left: -470px !important;
+    top: 10px !important;
+    left: -450px !important;
 }
 .cont-whats{
 transform: translateX(00px) !important;
@@ -922,8 +948,13 @@ transform: translateX(00px) !important;
     font-size: 35px;
     color: #70142E;
     margin-bottom: 12px;
+    
 }
-
+   #contatos .novo-texto-contatos {
+        position: relative !important;
+        left: 300px !important;
+        transform: none !important;
+    }
 .novo-texto-contatos p {
     font-family: 'Poppins', sans-serif;
     font-size: 16px;
@@ -933,7 +964,11 @@ transform: translateX(00px) !important;
     margin-left: 600px;
 }
 .cards-contatos .card-instagram {
-transform: translateY(220px);
+transform: translateY(-10px);
+}
+.cards-contatos .card-instagram {
+transform: translateX(250px);
+
 }
 .whats-cont svg{
 width: 45px;
@@ -1242,7 +1277,14 @@ margin: 12px 0 0;
     margin-left: 0;
     margin-right: -5px;
 }
-
+.card-curso,
+.card-curse,
+.box-curso {
+    height: auto !important;
+    min-height: 340px;
+    padding-bottom: 20px;
+    overflow: visible;
+}
 
 .retangulo-inscricao {
        display: flex !important;
@@ -1289,6 +1331,8 @@ margin: 12px 0 0;
     border-left: none;
     border-top: 1px solid #F3E7DF;
     padding-top: 20px;
+      position: relative !important;
+    z-index: 10 !important;
 }
 .preco-curso {
     transform: translateX(-30px);
@@ -1301,14 +1345,30 @@ margin: 12px 0 0;
     max-width: 100%;
     text-align: center;
     white-space: normal;
+    .botao-inscricao {
+    display: inline-block !important;
+    position: relative !important;
+    z-index: 20 !important;
+    pointer-events: auto !important;
+}
 }
 .container-contatos {
-  display: flex !important;
-        flex-direction: column !important;
-        width: 100%;
-        padding: 20px 12px;
-        gap: 15px;
-        transform: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 20px 10px !important;
+    box-sizing: border-box;
+}
+#h3-contatos,
+#paragrafo-cont {
+    position: static !important;
+    transform: none !important;
+    margin-left: 0 !important;
+    white-space: normal !important;
+    text-align: center !important;
 }
 .linha-contatos {
     display: none;
@@ -1326,31 +1386,11 @@ margin: 12px 0 0;
     width: 100%;
     text-align: center;
 }
-.texto-contatos h3 {
-    margin: 0 0 12px;
-    font-size: 30px;
-}
 
-.texto-contatos p {
-    font-size: 14px;
-    line-height: 1.6;
-    margin: 0 auto;
+#contatos .novo-texto-contatos {
+    left: 0 !important;
+    transform: none !important;
 }
-.cards-contatos {
-   display: grid !important;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        width: 100% !important;
-        gap: 10px;
-        margin: 0 !important;
-        position: static !important;
-        transform: none !important;
-}
-.cards-contatos .card-instagram {
-    width: 100% !important;
-        min-width: 0;
-        padding: 15px 8px;
-}
-
 
 
 .texto-instagram {
@@ -1370,23 +1410,14 @@ position: relative;
     overflow-wrap: anywhere;
     text-align: center;
 }
-.cont-whats {
-    display: flex;
-    justify-content: center;
-    width: 100%;
-    padding: 20px 15px;
-    margin: 0;
-    margin-top: 50px;
+.whats-cont {
+      width: 90% !important;
+    max-width: 230px !important;
+    min-width: 0 !important;
+    box-sizing: border-box;
+    padding: 15px 10px !important;
 }
 
-.whats-cont {
-    width: 100%;
-    max-width: 400px;
-    margin-left: 0;
-    margin-right: 0;
-    padding: 20px;
-    box-sizing: border-box;
-}
 .whats-cont .botao-whats {
     position: relative;
     top: 0 !important;
@@ -1432,6 +1463,25 @@ footer a {
         white-space: normal !important;
         text-align: center;
 }
+
+#contatos .cards-contatos {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100% !important;
+    position: static !important;
+    transform: none !important;
+    margin: 0 !important;
+    gap: 10px;
+}
+
+#contatos .cards-contatos .card-instagram {
+    position: static !important;
+    transform: none !important;
+    margin-left: 0 !important;
+    width: 100% !important;
+    min-width: 0;
+}
+
 }
 
 /* RESPONSIVIDADE PARA TABLETS */
@@ -1555,12 +1605,8 @@ footer a {
         transform: none !important;
     }
 
-    .cards-contatos {
-        margin: 0 !important;
-        transform: none !important;
-          position: relative !important;
-    left: 10px !important;
-    }
+  
+    
 .whats-cont .botao-whats {
     display: inline-block !important;
     transform: translateY(2px) !important;
@@ -1588,13 +1634,6 @@ footer a {
 
     .footer {
         margin-top: 0 !important;
-    }
-.novo-texto-contatos {
-        position: static !important;
-        transform: none !important;
-        width: 100%;
-        margin: 0 0 15px !important;
-        text-align: center;
     }
 .novo-texto-contatos p{
 margin-left: 200px;
@@ -1707,8 +1746,93 @@ margin-left: 200px;
         transform: none !important;
     }
 
+ #contatos .novo-texto-contatos {
+        position: static !important;
+        left: auto !important;
+        transform: none !important;
+        width: 100% !important;
+        margin: 20px auto !important;
+        text-align: center !important;
+    }
+
+    #h3-contatos {
+        margin: 0 0 10px !important;
+        transform: none !important;
+        white-space: normal !important;
+        text-align: center !important;
+    }
+
+    #paragrafo-cont {
+        margin: 0 auto !important;
+        transform: none !important;
+        text-align: center !important;
+        white-space: normal !important;
+    }
+
+    /* E-MAIL E INSTAGRAM */
+
+    #contatos .cards-contatos {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        position: static !important;
+        transform: none !important;
+    }
+
+    #contatos .cards-contatos .card-instagram {
+        margin-top: 0 !important;
+        transform: none !important;
+        width: 100% !important;
+        min-width: 0;
+    }
+
+    /* TELEFONE ABAIXO DOS CARDS */
+
+    .cont-whats {
+        margin: 15px auto 0 !important;
+        position: static !important;
+        transform: none !important;
+    }
+
+    .whats-cont {
+        position: static !important;
+        width: 100% !important;
+        max-width: 420px !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        transform: none !important;
+    }
 
     
+}
+
+/* CORRIGIR BOTÃO GARANTIR MINHA VAGA NO COMPUTADOR */
+
+@media (min-width: 1025px) {
+
+    .retangulo-inscricao {
+        position: relative;
+        z-index: 10;
+    }
+
+    .preco-curso {
+        position: relative;
+        z-index: 15;
+    }
+
+    .botao-inscricao {
+        display: inline-block;
+        position: relative;
+        z-index: 20;
+        pointer-events: auto !important;
+        cursor: pointer;
+    }
+   .box-curso {
+        height: 340px !important;
+    }
 }
 
 

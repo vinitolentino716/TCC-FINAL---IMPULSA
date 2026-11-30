@@ -1,0 +1,309 @@
+*{
+margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 15px;
+    background-color: #F5E8DC;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+/* CAIXA DO FORMULÁRIO */
+
+#form-Whats {
+    width: 100%;
+    max-width: 520px;
+    padding: 30px;
+
+    background-color: #FFF7F0;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* ÍCONE DO TELEFONE */
+
+#foto-telefone {
+    width: 45px;
+    height: 45px;
+    color: #8B1538;
+    align-self: center;
+    margin-bottom: 5px;
+}
+
+/* TÍTULO */
+
+#h1-form {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 25px;
+    color: #8B1538;
+    text-align: center;
+    margin: 0;
+}
+
+/* PARÁGRAFO */
+
+#paragrafo-form {
+    font-size: 13px;
+    color: #35292C;
+    text-align: center;
+    margin: -5px 0 10px;
+}
+
+/* CAMPOS */
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo-form label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #8B1538;
+}
+
+/* INPUTS */
+
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D9B7BE;
+    border-radius: 10px;
+    background-color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+/* QUANDO CLICAR NO CAMPO */
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    border-color: #8B1538;
+}
+
+/* OBSERVAÇÕES */
+
+#mensagem {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* BOTÃO */
+
+.button-envio {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+
+    background-color: #8B1538;
+    color: white;
+    border: none;
+    border-radius: 25px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.button-envio:hover {
+    background-color: #5A0C1F;
+    transform: translateY(-3px);
+}
+
+
+
+.footer{
+background-color: #70142E;
+    width: 100vw;
+    margin: 30px 0 0;
+    padding: 20px 15px;
+    box-sizing: border-box;
+}
+#paragraf-footer{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 25px;
+text-align: center;
+color: white;
+padding: 10px;
+margin: 10px;
+}
+#paragrafo-footer{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 20px;
+text-align: center;
+color: white;  
+}
+#paragrafo-fot{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 15px;
+text-align: center; 
+color: white; 
+}
+#paragrafs-footer{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 15px;
+text-align: center;
+color: white;
+}
+#paragrafo-footer5{
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    color: white;
+}
+    
+
+
+    
+    @media (max-width: 600px) {
+       body img {
+        display: block;
+        width: 300px !important;
+        max-width: 100%;
+        height: auto !important;
+        margin: 0 auto !important;
+    }
+    body {
+        width: 100%;
+        margin: 0;
+        padding: 15px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #form-Whats {
+        width: 100% !important;
+        max-width: 400px !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+        margin: 0 auto !important;
+        position: static !important;
+        transform: none !important;
+        padding: 20px 15px;
+    }
+}
+    
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    /* ORGANIZAR LOGO E FORMULÁRIO */
+
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        padding: 40px 20px;
+    }
+
+    /* LOGO DA SABRINA */
+
+    body img {
+        display: block;
+        width: 300px !important;
+        max-width: 100%;
+        height: auto !important;
+        margin: 0 auto !important;
+    }
+
+    /* CAIXA DO FORMULÁRIO */
+
+    #form-Whats {
+        width: 100%;
+        max-width: 520px;
+        padding: 30px;
+        margin: 0 auto;
+    }
+
+    /* TÍTULO */
+
+    #h1-form {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    /* CAMPOS */
+
+    .campo-form input,
+    .campo-form select,
+    .campo-form textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+@media (min-width: 1025px) {
+
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        min-height: 100vh;
+        padding: 40px 20px;
+    }
+
+    body img {
+        width: 180px !important;
+        height: auto !important;
+        max-width: 100%;
+        margin: 0 auto !important;
+        display: block;
+    }
+
+    #form-Whats {
+        width: 100%;
+        max-width: 520px;
+        margin: 0 auto !important;
+    }
+    
+@media (min-width: 1025px) {
+
+    body {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .footer {
+        width: 100% !important;
+        max-width: 100% !important;
+        left: auto !important;
+        transform: none !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+}
+
+}

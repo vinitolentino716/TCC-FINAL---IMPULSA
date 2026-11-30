@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Poppins:wght@400;500;600&display=swap');
+
+*{
+padding: 0%;
+margin: 0%;
+box-sizing: border-box;
+}
+#foto-inici{
+width: 300px;
+margin-left: 600px;
+}
+body {
+    background-color: #F5E8DC;
+    font-family: 'Poppins', sans-serif;
+    color: #70142E;
+}
+
+.cards-servicos {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 25px 80px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 28px;
+}
+
+
+
+.cards-servicos h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+
+
+.cards-servicos > p {
+    grid-column: 1 / -1;
+    text-align: center;
+
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+
+.cards-servicos > div {
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s ease;
+}
+
+.cards-servicos > div:hover {
+    transform: translateY(-6px);
+}
+
+#foto-camila {
+    object-fit: cover;
+    object-position: center;
+}
+
+.cards-servicos > div img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+
+    object-fit: contain;
+    background-color: #F0E4D9;
+}
+
+
+
+.cards-servicos > div p {
+    padding: 18px 15px;
+    text-align: center;
+
+    font-size: 14px;
+    font-weight: 600;
+    color: #70142E;
+    min-height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer{
+background-color: #70142E;
+    width: 100vw;
+    margin: 30px 0 0;
+    padding: 20px 15px;
+    box-sizing: border-box;
+}
+#paragraf-footer{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 25px;
+text-align: center;
+color: white;
+padding: 10px;
+margin: 10px;
+}
+#paragrafo-footer{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 20px;
+text-align: center;
+color: white;  
+}
+#paragrafo-fot{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 15px;
+text-align: center; 
+color: white; 
+}
+#paragrafs-footer{
+font-family: Arial, Helvetica, sans-serif;
+font-size: 15px;
+text-align: center;
+color: white;
+}
+#paragrafo-footer5{
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    color: white;
+}
+@media (max-width: 600px) {
+
+    /* LOGO DA SABRINA */
+
+    header {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        position: relative !important;
+        top: auto !important;
+        height: auto !important;
+        min-height: 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 15px 0 !important;
+    }
+
+    #foto-inici {
+        display: block !important;
+        position: static !important;
+        width: 130px !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        transform: none !important;
+    }
+
+    /* CARDS UM EMBAIXO DO OUTRO */
+
+    .cards-servicos {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 25px !important;
+
+        width: 100% !important;
+        margin: 0 auto !important;
+        padding: 20px 18px 50px !important;
+    }
+
+    /* TÍTULO */
+
+    .cards-servicos h1 {
+        font-size: 38px !important;
+        text-align: center !important;
+    }
+
+    .cards-servicos > p {
+        font-size: 13px !important;
+        text-align: center !important;
+        margin-bottom: 10px !important;
+    }
+
+    /* TAMANHO DOS CARDS */
+
+    .cards-servicos > div {
+        width: 100% !important;
+        max-width: 360px !important;
+        margin: 0 !important;
+    }
+
+    /* IMAGENS */
+
+    .cards-servicos > div img {
+        display: block;
+        width: 100% !important;
+        height: 300px !important;
+        object-fit: contain;
+    }
+
+    /* TEXTO DOS CARDS */
+
+    .cards-servicos > div p {
+        font-size: 14px !important;
+        padding: 15px !important;
+        text-align: center !important;
+    }
+
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    /* ESTRUTURA DA PÁGINA */
+
+    body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    /* CENTRALIZAR LOGO */
+
+    header {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        width: 100% !important;
+        padding: 15px 0 !important;
+    }
+
+    header a {
+        position: static !important;
+        margin: 0 auto !important;
+        transform: none !important;
+    }
+
+    #foto-inici {
+        display: block !important;
+        position: static !important;
+        width: 300px !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        transform: none !important;
+    }
+
+    /* MANTER CONTEÚDO ACIMA DO RODAPÉ */
+
+    .cards-servicos {
+        flex: 1;
+    }
+
+    /* RODAPÉ */
+
+    footer {
+        position: static !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        margin-top: auto !important;
+        padding: 20px 15px !important;
+        box-sizing: border-box;
+        text-align: center !important;
+        transform: none !important;
+    }
+}
+@media (min-width: 1025px) {
+
+    footer {
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        left: auto !important;
+        transform: none !important;
+    }
+
+}
+    

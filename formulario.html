@@ -3,52 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sabrina Neublum artes & festas</title>
+    <link rel="stylesheet" href="./formulario.css">
+      <link rel="icon" type="favicon.ico" href="./imagem/logo site branco.jpeg">
 </head>
 <body>
-    
+    <header>
+        <a href="./index.html">
+                <img id="foto-inici" src="./imagem/Logo Sabrina.png" >
+        </a>
+    </header>
+<form id="form-Whats">
+<i data-lucide="phone" id="foto-telefone"></i>
+<h1 id="h1-form">Entre em contato conosco</h1>
+<p id="paragrafo-form">Preencha os dados e fale com nossa equipe</p>
+    <div class="campo-form">
+        <label for="nome">Nome Completo:</label>
+        <input type="text" id="nome"
+               placeholder="Digite seu Nome" required>
+    </div>
+
+    <div class="campo-form">
+        <label for="email">Email:</label>
+        <input type="email" id="email"
+               placeholder="Digite seu Email">
+    </div>
+
+    <div class="campo-form">
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone"
+               placeholder="(11) 99999-9999">
+    </div>
+
+    <div class="campo-form">
+        <label for="motivo">Motivo do Contato:</label>
+        <select id="motivo" required>
+            <option value="">O que você quer nos consultar?</option>
+            <option value="Contratação">Contratação</option>
+            <option value="Solicitar Orçamento">
+                Solicitar Orçamento
+            </option>
+            <option value="Acompanhar pedido/Cancelamento">
+                Acompanhar pedido/Cancelamento
+            </option>
+            <option value="Outras dúvidas">Outras dúvidas</option>
+        </select>
+    </div>
+
+    <div class="campo-form">
+        <label for="mensagem">OBSERVAÇÕES:</label>
+        <textarea id="mensagem"
+                  placeholder="Digite sua Mensagem"></textarea>
+    </div>
+
+    <button type="submit" class="button-envio">
+        Enviar Solicitação
+    </button>
+
+</form>
+
+     
+<footer class="footer">
+<p id="paragraf-footer">&copy;2026 Sabrina Neublum Artes & Festas | Todos os direitos reservados.</p>
+<p id="paragrafo-footer">Política de Privacidade | Termos de Uso</p>
+<p id="paragrafo-fot">SABRINA NEUBLUM ORLANDI – ME – CNPJ 41.114.382/0001-61</p>
+<p id="paragrafs-footer">Rua Professor Batista de Brito, 68 – Vila Pauliceia, São Paulo – SP, 02301-080</p>
+<p id="paragrafo-footer5">contato@sabrinaneublum.com.br</p>
+</footer>
+
+<script src="./main.js"></script>
 </body>
 </html>
 
 
-<!--
- <form id="form-Whats">
 
-        <div class="campo-form">
-        <label for="nome">Nome Completo:</label>
-        <input type="text" id="nome" placeholder="Digite seu Nome" required>
-        </div>
-
-        <div class="campo-form">
-        <label for="Email">Email:</label>
-        <input type="email" id="email" placeholder="Digite seu Email">
-        </div>
-
-        <div class="campo-form">
-        <label for="telefone">Telefone:</label>
-        <input type="tel" id="telefone" placeholder="(11) 9999-9999">
-        </div>
-
-         <div class="campo-form">
-        <label for="duvidas">Motivo do Contato:</label>
-        <select id="motivo">
-            <option value="Selecione">O que você quer nos consultar</option>
-            <option value="Administrativo">Contratação</option>
-            <option value="Progrador">Solicitar Orçamento</option>
-            <option value="Designer">Acompanhar pedido/Cancelamento</option>
-            <option value="Analista">Outras dúvidas</option>
-    
-        </select>
-</div>
-
-        <div class="campo-form">
-        <label for="mensagem">OBSERVAÇÕES:</label>
-        </div>
-        <textarea id="mensagem" placeholder="Digite sua Mensagem"></textarea>
-    
-        <button type="submit" class="button-envio">Enviar Solicitação</button>
-  
-        </form>
      
 
 
@@ -56,4 +84,3 @@
 
 
 
--->
