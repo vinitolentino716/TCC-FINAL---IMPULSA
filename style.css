@@ -1833,6 +1833,9 @@ margin-left: 200px;
    .box-curso {
         height: 340px !important;
     }
+     #contatos .container-contatos {
+        transform: translateX(-95px) !important;
+    }
 }
 
 

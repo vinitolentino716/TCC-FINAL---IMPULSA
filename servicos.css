@@ -266,6 +266,32 @@ color: white;
     }
 }
 @media (min-width: 1025px) {
+ header {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        width: 100% !important;
+        padding: 20px 0 !important;
+        margin: 0 !important;
+        box-sizing: border-box;
+    }
+
+    header a {
+        position: static !important;
+        margin: 0 !important;
+        transform: none !important;
+    }
+
+    #foto-inici {
+        display: block !important;
+        position: static !important;
+        width: 300px !important;
+        height: auto !important;
+        margin: 0 !important;
+        transform: none !important;
+    }
+
+
 
     footer {
         width: 100% !important;
